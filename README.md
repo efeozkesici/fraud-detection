@@ -58,7 +58,7 @@ The following supervised machine learning algorithms have been implemented:
 | Logistic Regression | ✅ Completed |
 | Random Forest | ✅ Completed |
 | XGBoost | ✅ Completed |
-| LightGBM | ⬜ Planned |
+| LightGBM | ✅ Completed |
 | CatBoost | ⬜ Planned |
 | Support Vector Machine (SVM) | ⬜ Planned |
 | Isolation Forest | ⬜ Planned |
